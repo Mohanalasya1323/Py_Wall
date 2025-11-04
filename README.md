@@ -30,7 +30,7 @@
 Clone or download the repository to your local machine:
 
 ```bash
-git clone https://github.com/CEHCVKR/PyWall.git
+git clone https://github.com/Mohanalasya1323/Network-Port-Scanner.git
 cd PyWall
 ```
 
@@ -104,7 +104,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Author
 
-**Chinnapareddy Venkata Karthik Reddy**
+**MANEPALLI MOHANA LASYA  **
 
-- LinkedIn: [https://www.linkedin.com/in/cvkr/](https://www.linkedin.com/in/cvkr/)
-- GitHub: [https://github.com/CEHCVKR](https://github.com/CEHCVKR)
+- 📧 Email: [lasya2313@gmail.com](mailto:lasya2313@gmail.com)
+- 🌐 GitHub: [@Mohanalasya1323](https://github.com/Mohanalasya1323)
